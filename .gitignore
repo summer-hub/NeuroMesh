@@ -1,0 +1,78 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.so
+.Python
+build/
+develop-eggs/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg
+
+# PyTorch / Models
+*.pth
+*.pt
+*.bin
+*.safetensors
+checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env.local
+.env.*.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude local settings
+.claude/settings.local.json
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.nyc_output/
+
+# LangGraph reference repos
+langgraph-js/
+langgraph-py/
+
+# Generated outputs
+generated/
+
+# Trace data and router weights (regeneratable)
+examples/traces.json
+examples/router-weights.json
