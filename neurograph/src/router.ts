@@ -19,7 +19,7 @@ import { BaseNode } from './node.js';
 
 // ---- MLP in pure TypeScript (zero dependencies) ----
 
-class SimpleMLP {
+export class SimpleMLP {
   private w1: Float32Array[]; // [hiddenDim][inputDim]
   private b1: Float32Array;    // [hiddenDim]
   private w2: Float32Array[]; // [outputDim][hiddenDim]
